@@ -1,0 +1,22 @@
+ß╗¿ng vi├¬n: cascade Haiku ΓåÆ Sonnet, ng╞░ß╗íng 0.6
+  eval 0.905 (baseline 0.920) | p95 latency 3900 ms | p95 TTFT 700 ms | cost thay ─æß╗òi -76%
+  => PASS
+exit=0
+
+ß╗¿ng vi├¬n: 100% Haiku 5.5
+  eval 0.818 (baseline 0.920) | p95 latency 1900 ms | p95 TTFT 300 ms | cost thay ─æß╗òi -94%
+  - FAIL [eval_below_min] eval score d╞░ß╗¢i ng╞░ß╗íng tß╗æi thiß╗âu
+  - FAIL [eval_regression] eval score giß║úm qu├í mß╗⌐c cho ph├⌐p so vß╗¢i baseline
+exit=1
+
+ß╗¿ng vi├¬n: bß║¡t prompt cache nh╞░ng ─æß║╖t order ID l├¬n ─æß║ºu prompt
+  eval 0.920 (baseline 0.920) | p95 latency 3350 ms | p95 TTFT 560 ms | cost thay ─æß╗òi +11%
+  - FAIL [no_savings] cost per resolved ticket kh├┤ng giß║úm
+exit=1
+
+ß╗¿ng vi├¬n: self-hosted, scale-to-zero ban ─æ├¬m
+  eval 0.920 (baseline 0.920) | p95 latency 9400 ms | p95 TTFT 8900 ms | cost thay ─æß╗òi -17%
+  - FAIL [latency_p95] p95 latency v╞░ß╗út SLO
+  - FAIL [ttft_p95] p95 time-to-first-token v╞░ß╗út SLO
+exit=1
+
